@@ -1,0 +1,454 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Document>
+  <Engineering version="V{{VER}}" />
+  <DocumentInfo>
+    <Created>2026-12-20T07:32:14.0293262Z</Created>
+    <ExportSetting>None</ExportSetting>
+    <InstalledProducts>
+      <Product>
+        <DisplayName>Totally Integrated Automation Portal</DisplayName>
+        <DisplayVersion>V20</DisplayVersion>
+      </Product>
+      <OptionPackage>
+        <DisplayName>TIA Portal Openness</DisplayName>
+        <DisplayVersion>V20</DisplayVersion>
+      </OptionPackage>
+      <OptionPackage>
+        <DisplayName>TIA Portal Version Control Interface</DisplayName>
+        <DisplayVersion>V20</DisplayVersion>
+      </OptionPackage>
+      <Product>
+        <DisplayName>STEP 7 Professional</DisplayName>
+        <DisplayVersion>V20</DisplayVersion>
+      </Product>
+      <OptionPackage>
+        <DisplayName>STEP 7 Safety</DisplayName>
+        <DisplayVersion>V20</DisplayVersion>
+      </OptionPackage>
+      <Product>
+        <DisplayName>WinCC Basic/Comfort/Advanced</DisplayName>
+        <DisplayVersion>V20</DisplayVersion>
+      </Product>
+    </InstalledProducts>
+  </DocumentInfo>
+  <Hmi.Communication.Connection ID="0">
+    <AttributeList>
+      <Driver>{{DRIVER}}</Driver>
+      <InterfaceType>ETHERNET</InterfaceType>
+      <Name>{{NAME}}</Name>
+      <PhysicId>S7_ETHERNET_IP4</PhysicId>
+      <ProtocolId>S7_ETHERNET_IP4</ProtocolId>
+    </AttributeList>
+    <ObjectList>
+      <Hmi.Alarm.AlarmDisplayClass ID="1" CompositionName="AlarmDisplayClasses">
+        <AttributeList>
+          <Id>DisplayClass0</Id>
+          <Selected>true</Selected>
+        </AttributeList>
+      </Hmi.Alarm.AlarmDisplayClass>
+      <Hmi.Alarm.AlarmDisplayClass ID="2" CompositionName="AlarmDisplayClasses">
+        <AttributeList>
+          <Id>DisplayClass1</Id>
+          <Selected>true</Selected>
+        </AttributeList>
+      </Hmi.Alarm.AlarmDisplayClass>
+      <Hmi.Alarm.AlarmDisplayClass ID="3" CompositionName="AlarmDisplayClasses">
+        <AttributeList>
+          <Id>DisplayClass2</Id>
+          <Selected>true</Selected>
+        </AttributeList>
+      </Hmi.Alarm.AlarmDisplayClass>
+      <Hmi.Alarm.AlarmDisplayClass ID="4" CompositionName="AlarmDisplayClasses">
+        <AttributeList>
+          <Id>DisplayClass3</Id>
+          <Selected>true</Selected>
+        </AttributeList>
+      </Hmi.Alarm.AlarmDisplayClass>
+      <Hmi.Alarm.AlarmDisplayClass ID="5" CompositionName="AlarmDisplayClasses">
+        <AttributeList>
+          <Id>DisplayClass4</Id>
+          <Selected>true</Selected>
+        </AttributeList>
+      </Hmi.Alarm.AlarmDisplayClass>
+      <Hmi.Alarm.AlarmDisplayClass ID="6" CompositionName="AlarmDisplayClasses">
+        <AttributeList>
+          <Id>DisplayClass5</Id>
+          <Selected>true</Selected>
+        </AttributeList>
+      </Hmi.Alarm.AlarmDisplayClass>
+      <Hmi.Alarm.AlarmDisplayClass ID="7" CompositionName="AlarmDisplayClasses">
+        <AttributeList>
+          <Id>DisplayClass6</Id>
+          <Selected>true</Selected>
+        </AttributeList>
+      </Hmi.Alarm.AlarmDisplayClass>
+      <Hmi.Alarm.AlarmDisplayClass ID="8" CompositionName="AlarmDisplayClasses">
+        <AttributeList>
+          <Id>DisplayClass7</Id>
+          <Selected>true</Selected>
+        </AttributeList>
+      </Hmi.Alarm.AlarmDisplayClass>
+      <Hmi.Alarm.AlarmDisplayClass ID="9" CompositionName="AlarmDisplayClasses">
+        <AttributeList>
+          <Id>DisplayClass8</Id>
+          <Selected>true</Selected>
+        </AttributeList>
+      </Hmi.Alarm.AlarmDisplayClass>
+      <Hmi.Alarm.AlarmDisplayClass ID="A" CompositionName="AlarmDisplayClasses">
+        <AttributeList>
+          <Id>DisplayClass9</Id>
+          <Selected>true</Selected>
+        </AttributeList>
+      </Hmi.Alarm.AlarmDisplayClass>
+      <Hmi.Alarm.AlarmDisplayClass ID="B" CompositionName="AlarmDisplayClasses">
+        <AttributeList>
+          <Id>DisplayClass10</Id>
+          <Selected>true</Selected>
+        </AttributeList>
+      </Hmi.Alarm.AlarmDisplayClass>
+      <Hmi.Alarm.AlarmDisplayClass ID="C" CompositionName="AlarmDisplayClasses">
+        <AttributeList>
+          <Id>DisplayClass11</Id>
+          <Selected>true</Selected>
+        </AttributeList>
+      </Hmi.Alarm.AlarmDisplayClass>
+      <Hmi.Alarm.AlarmDisplayClass ID="D" CompositionName="AlarmDisplayClasses">
+        <AttributeList>
+          <Id>DisplayClass12</Id>
+          <Selected>true</Selected>
+        </AttributeList>
+      </Hmi.Alarm.AlarmDisplayClass>
+      <Hmi.Alarm.AlarmDisplayClass ID="E" CompositionName="AlarmDisplayClasses">
+        <AttributeList>
+          <Id>DisplayClass13</Id>
+          <Selected>true</Selected>
+        </AttributeList>
+      </Hmi.Alarm.AlarmDisplayClass>
+      <Hmi.Alarm.AlarmDisplayClass ID="F" CompositionName="AlarmDisplayClasses">
+        <AttributeList>
+          <Id>DisplayClass14</Id>
+          <Selected>true</Selected>
+        </AttributeList>
+      </Hmi.Alarm.AlarmDisplayClass>
+      <Hmi.Alarm.AlarmDisplayClass ID="10" CompositionName="AlarmDisplayClasses">
+        <AttributeList>
+          <Id>DisplayClass15</Id>
+          <Selected>true</Selected>
+        </AttributeList>
+      </Hmi.Alarm.AlarmDisplayClass>
+      <Hmi.Alarm.AlarmDisplayClass ID="11" CompositionName="AlarmDisplayClasses">
+        <AttributeList>
+          <Id>DisplayClass16</Id>
+          <Selected>true</Selected>
+        </AttributeList>
+      </Hmi.Alarm.AlarmDisplayClass>
+      <Hmi.Communication.AreaPointer ID="12" CompositionName="AreaPointers">
+        <AttributeList>
+          <AreaPointerType>Coordination</AreaPointerType>
+          <NameIndex>1</NameIndex>
+        </AttributeList>
+        <ObjectList>
+          <MultilingualText ID="13" CompositionName="Comment">
+            <ObjectList>
+              <MultilingualTextItem ID="14" CompositionName="Items">
+                <AttributeList>
+                  <Culture>en-US</Culture>
+                  <Text />
+                </AttributeList>
+              </MultilingualTextItem>
+              <MultilingualTextItem ID="15" CompositionName="Items">
+                <AttributeList>
+                  <Culture>zh-CN</Culture>
+                  <Text />
+                </AttributeList>
+              </MultilingualTextItem>
+            </ObjectList>
+          </MultilingualText>
+        </ObjectList>
+      </Hmi.Communication.AreaPointer>
+      <Hmi.Communication.AreaPointer ID="16" CompositionName="AreaPointers">
+        <AttributeList>
+          <AreaPointerType>Coordination</AreaPointerType>
+          <NameIndex>2</NameIndex>
+        </AttributeList>
+        <ObjectList>
+          <MultilingualText ID="17" CompositionName="Comment">
+            <ObjectList>
+              <MultilingualTextItem ID="18" CompositionName="Items">
+                <AttributeList>
+                  <Culture>en-US</Culture>
+                  <Text />
+                </AttributeList>
+              </MultilingualTextItem>
+              <MultilingualTextItem ID="19" CompositionName="Items">
+                <AttributeList>
+                  <Culture>zh-CN</Culture>
+                  <Text />
+                </AttributeList>
+              </MultilingualTextItem>
+            </ObjectList>
+          </MultilingualText>
+        </ObjectList>
+      </Hmi.Communication.AreaPointer>
+      <Hmi.Communication.AreaPointer ID="1A" CompositionName="AreaPointers">
+        <AttributeList>
+          <AreaPointerType>Coordination</AreaPointerType>
+          <NameIndex>3</NameIndex>
+        </AttributeList>
+        <ObjectList>
+          <MultilingualText ID="1B" CompositionName="Comment">
+            <ObjectList>
+              <MultilingualTextItem ID="1C" CompositionName="Items">
+                <AttributeList>
+                  <Culture>en-US</Culture>
+                  <Text />
+                </AttributeList>
+              </MultilingualTextItem>
+              <MultilingualTextItem ID="1D" CompositionName="Items">
+                <AttributeList>
+                  <Culture>zh-CN</Culture>
+                  <Text />
+                </AttributeList>
+              </MultilingualTextItem>
+            </ObjectList>
+          </MultilingualText>
+        </ObjectList>
+      </Hmi.Communication.AreaPointer>
+      <Hmi.Communication.AreaPointer ID="1E" CompositionName="AreaPointers">
+        <AttributeList>
+          <AreaPointerType>Coordination</AreaPointerType>
+          <NameIndex>4</NameIndex>
+        </AttributeList>
+        <ObjectList>
+          <MultilingualText ID="1F" CompositionName="Comment">
+            <ObjectList>
+              <MultilingualTextItem ID="20" CompositionName="Items">
+                <AttributeList>
+                  <Culture>en-US</Culture>
+                  <Text />
+                </AttributeList>
+              </MultilingualTextItem>
+              <MultilingualTextItem ID="21" CompositionName="Items">
+                <AttributeList>
+                  <Culture>zh-CN</Culture>
+                  <Text />
+                </AttributeList>
+              </MultilingualTextItem>
+            </ObjectList>
+          </MultilingualText>
+        </ObjectList>
+      </Hmi.Communication.AreaPointer>
+      <Hmi.Communication.AreaPointer ID="22" CompositionName="AreaPointers">
+        <AttributeList>
+          <AreaPointerType>Coordination</AreaPointerType>
+          <NameIndex>5</NameIndex>
+        </AttributeList>
+        <ObjectList>
+          <MultilingualText ID="23" CompositionName="Comment">
+            <ObjectList>
+              <MultilingualTextItem ID="24" CompositionName="Items">
+                <AttributeList>
+                  <Culture>en-US</Culture>
+                  <Text />
+                </AttributeList>
+              </MultilingualTextItem>
+              <MultilingualTextItem ID="25" CompositionName="Items">
+                <AttributeList>
+                  <Culture>zh-CN</Culture>
+                  <Text />
+                </AttributeList>
+              </MultilingualTextItem>
+            </ObjectList>
+          </MultilingualText>
+        </ObjectList>
+      </Hmi.Communication.AreaPointer>
+      <Hmi.Communication.AreaPointer ID="26" CompositionName="AreaPointers">
+        <AttributeList>
+          <AreaPointerType>Coordination</AreaPointerType>
+          <NameIndex>6</NameIndex>
+        </AttributeList>
+        <ObjectList>
+          <MultilingualText ID="27" CompositionName="Comment">
+            <ObjectList>
+              <MultilingualTextItem ID="28" CompositionName="Items">
+                <AttributeList>
+                  <Culture>en-US</Culture>
+                  <Text />
+                </AttributeList>
+              </MultilingualTextItem>
+              <MultilingualTextItem ID="29" CompositionName="Items">
+                <AttributeList>
+                  <Culture>zh-CN</Culture>
+                  <Text />
+                </AttributeList>
+              </MultilingualTextItem>
+            </ObjectList>
+          </MultilingualText>
+        </ObjectList>
+      </Hmi.Communication.AreaPointer>
+      <Hmi.Communication.AreaPointer ID="2A" CompositionName="AreaPointers">
+        <AttributeList>
+          <AreaPointerType>Coordination</AreaPointerType>
+          <NameIndex>7</NameIndex>
+        </AttributeList>
+        <ObjectList>
+          <MultilingualText ID="2B" CompositionName="Comment">
+            <ObjectList>
+              <MultilingualTextItem ID="2C" CompositionName="Items">
+                <AttributeList>
+                  <Culture>en-US</Culture>
+                  <Text />
+                </AttributeList>
+              </MultilingualTextItem>
+              <MultilingualTextItem ID="2D" CompositionName="Items">
+                <AttributeList>
+                  <Culture>zh-CN</Culture>
+                  <Text />
+                </AttributeList>
+              </MultilingualTextItem>
+            </ObjectList>
+          </MultilingualText>
+        </ObjectList>
+      </Hmi.Communication.AreaPointer>
+      <Hmi.Communication.AreaPointer ID="2E" CompositionName="AreaPointers">
+        <AttributeList>
+          <AreaPointerType>Coordination</AreaPointerType>
+          <NameIndex>8</NameIndex>
+        </AttributeList>
+        <ObjectList>
+          <MultilingualText ID="2F" CompositionName="Comment">
+            <ObjectList>
+              <MultilingualTextItem ID="30" CompositionName="Items">
+                <AttributeList>
+                  <Culture>en-US</Culture>
+                  <Text />
+                </AttributeList>
+              </MultilingualTextItem>
+              <MultilingualTextItem ID="31" CompositionName="Items">
+                <AttributeList>
+                  <Culture>zh-CN</Culture>
+                  <Text />
+                </AttributeList>
+              </MultilingualTextItem>
+            </ObjectList>
+          </MultilingualText>
+        </ObjectList>
+      </Hmi.Communication.AreaPointer>
+      <Hmi.Communication.AreaPointer ID="32" CompositionName="AreaPointers">
+        <AttributeList>
+          <AreaPointerType>DateTime</AreaPointerType>
+          <NameIndex>1</NameIndex>
+        </AttributeList>
+        <ObjectList>
+          <MultilingualText ID="33" CompositionName="Comment">
+            <ObjectList>
+              <MultilingualTextItem ID="34" CompositionName="Items">
+                <AttributeList>
+                  <Culture>en-US</Culture>
+                  <Text />
+                </AttributeList>
+              </MultilingualTextItem>
+              <MultilingualTextItem ID="35" CompositionName="Items">
+                <AttributeList>
+                  <Culture>zh-CN</Culture>
+                  <Text />
+                </AttributeList>
+              </MultilingualTextItem>
+            </ObjectList>
+          </MultilingualText>
+        </ObjectList>
+      </Hmi.Communication.AreaPointer>
+      <Hmi.Communication.AreaPointer ID="36" CompositionName="AreaPointers">
+        <AttributeList>
+          <AreaPointerType>JobMailbox</AreaPointerType>
+          <NameIndex>1</NameIndex>
+        </AttributeList>
+        <ObjectList>
+          <MultilingualText ID="37" CompositionName="Comment">
+            <ObjectList>
+              <MultilingualTextItem ID="38" CompositionName="Items">
+                <AttributeList>
+                  <Culture>en-US</Culture>
+                  <Text />
+                </AttributeList>
+              </MultilingualTextItem>
+              <MultilingualTextItem ID="39" CompositionName="Items">
+                <AttributeList>
+                  <Culture>zh-CN</Culture>
+                  <Text />
+                </AttributeList>
+              </MultilingualTextItem>
+            </ObjectList>
+          </MultilingualText>
+        </ObjectList>
+      </Hmi.Communication.AreaPointer>
+      <Hmi.Communication.AreaPointer ID="3A" CompositionName="AreaPointers">
+        <AttributeList>
+          <AreaPointerType>DataMailbox</AreaPointerType>
+          <NameIndex>1</NameIndex>
+        </AttributeList>
+        <ObjectList>
+          <MultilingualText ID="3B" CompositionName="Comment">
+            <ObjectList>
+              <MultilingualTextItem ID="3C" CompositionName="Items">
+                <AttributeList>
+                  <Culture>en-US</Culture>
+                  <Text />
+                </AttributeList>
+              </MultilingualTextItem>
+              <MultilingualTextItem ID="3D" CompositionName="Items">
+                <AttributeList>
+                  <Culture>zh-CN</Culture>
+                  <Text />
+                </AttributeList>
+              </MultilingualTextItem>
+            </ObjectList>
+          </MultilingualText>
+        </ObjectList>
+      </Hmi.Communication.AreaPointer>
+      <MultilingualText ID="3E" CompositionName="Comment">
+        <ObjectList>
+          <MultilingualTextItem ID="3F" CompositionName="Items">
+            <AttributeList>
+              <Culture>en-US</Culture>
+              <Text />
+            </AttributeList>
+          </MultilingualTextItem>
+          <MultilingualTextItem ID="40" CompositionName="Items">
+            <AttributeList>
+              <Culture>zh-CN</Culture>
+              <Text />
+            </AttributeList>
+          </MultilingualTextItem>
+        </ObjectList>
+      </MultilingualText>
+      <Hmi.Communication.NameValuePair ID="41" CompositionName="PhysicValues">
+        <AttributeList>
+          <Name>LocAddress</Name>
+          <Value>{{LOCIP}}</Value>
+        </AttributeList>
+      </Hmi.Communication.NameValuePair>
+      <Hmi.Communication.NameValuePair ID="42" CompositionName="PhysicValues">
+        <AttributeList>
+          <Name>LocDeviceName</Name>
+        </AttributeList>
+      </Hmi.Communication.NameValuePair>
+      <Hmi.Communication.NameValuePair ID="43" CompositionName="ProtocolValues">
+        <AttributeList>
+          <Name>TimeSyncMode</Name>
+        </AttributeList>
+      </Hmi.Communication.NameValuePair>
+      <Hmi.Communication.NameValuePair ID="44" CompositionName="ProtocolValues">
+        <AttributeList>
+          <Name>RemStAddress</Name>
+          <Value>{{REMIP}}</Value>
+        </AttributeList>
+      </Hmi.Communication.NameValuePair>
+      <Hmi.Communication.NameValuePair ID="45" CompositionName="ProtocolValues">
+        <AttributeList>
+          <Name>Password</Name>
+        </AttributeList>
+      </Hmi.Communication.NameValuePair>
+    </ObjectList>
+  </Hmi.Communication.Connection>
+</Document>

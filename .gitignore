@@ -1,0 +1,22 @@
+# 构建与发布产物
+dist/
+build/
+work/
+src/core/tiaconv.exe
+src/host/*.exe
+*.exe
+*.dll
+*.pdb
+*.TMP
+
+# 运行日志、压缩包、临时与缓存文件
+*.log
+*.zip
+*.tmp
+*.cache.json
+*.bak
+*.bak2
+*.user
+
+# GUI 自动化调试截图
+*.png
